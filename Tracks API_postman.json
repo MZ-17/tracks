@@ -1,0 +1,393 @@
+{
+  "version": "1",
+  "name": "Tracks API",
+  "items": [
+    {
+      "name": "requete-DELETE/salles/2",
+      "type": "http",
+      "seq": 1,
+      "tags": [],
+      "request": {
+        "method": "delete",
+        "url": "",
+        "params": [],
+        "headers": [],
+        "auth": {
+          "mode": "none"
+        },
+        "body": {
+          "mode": "none"
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": ""
+      },
+      "settings": {},
+      "filename": "requete-DELETE-salles-2.yml",
+      "pathname": "d:/Cours 3ieme annee/Conception D'application API REST/TP/tracks/app/Http/Controllers/Api/Tracks API/requete-DELETE-salles-2.yml",
+      "draft": null,
+      "partial": true,
+      "loading": false,
+      "size": 0.00024318695068359375,
+      "depth": 1
+    },
+    {
+      "name": "requete-GET/salles/2",
+      "type": "http",
+      "seq": 4,
+      "tags": [],
+      "request": {
+        "method": "get",
+        "url": "",
+        "params": [],
+        "headers": [],
+        "auth": {
+          "mode": "none"
+        },
+        "body": {
+          "mode": "none"
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": ""
+      },
+      "settings": {},
+      "filename": "requete-GET-salles-2.yml",
+      "pathname": "d:/Cours 3ieme annee/Conception D'application API REST/TP/tracks/app/Http/Controllers/Api/Tracks API/requete-GET-salles-2.yml",
+      "draft": null,
+      "partial": true,
+      "loading": false,
+      "size": 0.00024318695068359375,
+      "depth": 1
+    },
+    {
+      "name": "requete-GET_/salles/9999",
+      "type": "http",
+      "seq": 1,
+      "tags": [],
+      "request": {
+        "method": "get",
+        "url": "",
+        "params": [],
+        "headers": [],
+        "auth": {
+          "mode": "none"
+        },
+        "body": {
+          "mode": "none"
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": ""
+      },
+      "settings": {},
+      "filename": "requete-GET_-salles-9999.yml",
+      "pathname": "d:/Cours 3ieme annee/Conception D'application API REST/TP/tracks/app/Http/Controllers/Api/Tracks API/requete-GET_-salles-9999.yml",
+      "draft": null,
+      "partial": true,
+      "loading": false,
+      "size": 0.0002498626708984375,
+      "depth": 1
+    },
+    {
+      "name": "requete-GET_BatimentA ",
+      "type": "http",
+      "seq": 2,
+      "tags": [],
+      "request": {
+        "method": "get",
+        "url": "",
+        "params": [],
+        "headers": [],
+        "auth": {
+          "mode": "none"
+        },
+        "body": {
+          "mode": "none"
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": ""
+      },
+      "settings": {},
+      "filename": "requete-GET_BatimentA.yml",
+      "pathname": "d:/Cours 3ieme annee/Conception D'application API REST/TP/tracks/app/Http/Controllers/Api/Tracks API/requete-GET_BatimentA.yml",
+      "draft": null,
+      "partial": true,
+      "loading": false,
+      "size": 0.008391380310058594,
+      "depth": 1
+    },
+    {
+      "name": "requete-GET_salles/1",
+      "type": "http",
+      "seq": 3,
+      "tags": [],
+      "request": {
+        "method": "get",
+        "url": "",
+        "params": [],
+        "headers": [],
+        "auth": {
+          "mode": "none"
+        },
+        "body": {
+          "mode": "none"
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": ""
+      },
+      "settings": {},
+      "filename": "requete-GET_salles-1.yml",
+      "pathname": "d:/Cours 3ieme annee/Conception D'application API REST/TP/tracks/app/Http/Controllers/Api/Tracks API/requete-GET_salles-1.yml",
+      "draft": null,
+      "partial": true,
+      "loading": false,
+      "size": 0.00024318695068359375,
+      "depth": 1
+    },
+    {
+      "name": "requete-PATCH/salles/1",
+      "type": "http",
+      "seq": 5,
+      "tags": [],
+      "request": {
+        "method": "patch",
+        "url": "",
+        "params": [],
+        "headers": [],
+        "auth": {
+          "mode": "none"
+        },
+        "body": {
+          "mode": "none"
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": ""
+      },
+      "settings": {},
+      "filename": "requete-PATCH-salles-1.yml",
+      "pathname": "d:/Cours 3ieme annee/Conception D'application API REST/TP/tracks/app/Http/Controllers/Api/Tracks API/requete-PATCH-salles-1.yml",
+      "draft": null,
+      "partial": true,
+      "loading": false,
+      "size": 0.00029850006103515625,
+      "depth": 1
+    },
+    {
+      "name": "requete-POST/salles",
+      "type": "http",
+      "seq": 6,
+      "tags": [],
+      "request": {
+        "method": "post",
+        "url": "",
+        "params": [],
+        "headers": [],
+        "auth": {
+          "mode": "none"
+        },
+        "body": {
+          "mode": "none"
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": ""
+      },
+      "settings": {},
+      "filename": "requete-POST-salles.yml",
+      "pathname": "d:/Cours 3ieme annee/Conception D'application API REST/TP/tracks/app/Http/Controllers/Api/Tracks API/requete-POST-salles.yml",
+      "draft": null,
+      "partial": true,
+      "loading": false,
+      "size": 0.0002918243408203125,
+      "depth": 1
+    },
+    {
+      "name": "requete-PUT/salles/1",
+      "type": "http",
+      "seq": 8,
+      "tags": [],
+      "request": {
+        "method": "put",
+        "url": "",
+        "params": [],
+        "headers": [],
+        "auth": {
+          "mode": "none"
+        },
+        "body": {
+          "mode": "none"
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": ""
+      },
+      "settings": {},
+      "filename": "requete-PUT-salles-1.yml",
+      "pathname": "d:/Cours 3ieme annee/Conception D'application API REST/TP/tracks/app/Http/Controllers/Api/Tracks API/requete-PUT-salles-1.yml",
+      "draft": null,
+      "partial": true,
+      "loading": false,
+      "size": 0.008317947387695312,
+      "depth": 1
+    },
+    {
+      "name": "requete-POST/salles ",
+      "type": "http",
+      "seq": 7,
+      "tags": [],
+      "request": {
+        "method": "post",
+        "url": "",
+        "params": [],
+        "headers": [],
+        "auth": {
+          "mode": "none"
+        },
+        "body": {
+          "mode": "none"
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": ""
+      },
+      "settings": {},
+      "filename": "requete1.yml",
+      "pathname": "d:/Cours 3ieme annee/Conception D'application API REST/TP/tracks/app/Http/Controllers/Api/Tracks API/requete1.yml",
+      "draft": null,
+      "partial": true,
+      "loading": false,
+      "size": 0.00038909912109375,
+      "depth": 1
+    },
+    {
+      "name": "verifier",
+      "type": "http",
+      "seq": 9,
+      "tags": [],
+      "request": {
+        "method": "get",
+        "url": "",
+        "params": [],
+        "headers": [],
+        "auth": {
+          "mode": "none"
+        },
+        "body": {
+          "mode": "none"
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": ""
+      },
+      "settings": {},
+      "filename": "verifier.yml",
+      "pathname": "d:/Cours 3ieme annee/Conception D'application API REST/TP/tracks/app/Http/Controllers/Api/Tracks API/verifier.yml",
+      "draft": null,
+      "partial": true,
+      "loading": false,
+      "size": 0.00022792816162109375,
+      "depth": 1
+    }
+  ],
+  "environments": [],
+  "runtimeVariables": {},
+  "brunoConfig": {
+    "opencollection": "1.0.0",
+    "name": "Tracks API",
+    "type": "collection",
+    "ignore": [
+      "node_modules",
+      ".git"
+    ],
+    "presets": {
+      "requestType": "http",
+      "requestUrl": "http://127.0.0.1:8000/api"
+    },
+    "proxy": {
+      "inherit": true,
+      "config": {
+        "protocol": "http",
+        "hostname": "",
+        "port": "",
+        "auth": {
+          "username": "",
+          "password": ""
+        },
+        "bypassProxy": ""
+      }
+    }
+  },
+  "securityConfig": {
+    "jsSandboxMode": "safe"
+  },
+  "settingsSelectedTab": "overview",
+  "folderLevelSettingsSelectedTab": {},
+  "allTags": [],
+  "format": "yml",
+  "importedAt": 1796874642950,
+  "lastAction": null,
+  "root": {
+    "meta": null,
+    "request": {
+      "headers": [
+        {
+          "uid": "MxXduYiCHzjkjUxZTa8w5",
+          "name": "Accept",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "auth": {
+        "mode": "none",
+        "awsv4": null,
+        "basic": null,
+        "bearer": null,
+        "digest": null,
+        "ntlm": null,
+        "oauth2": null,
+        "wsse": null,
+        "apikey": null,
+        "akamaiEdgegrid": null
+      },
+      "script": {
+        "req": null,
+        "res": null
+      },
+      "vars": {
+        "req": [],
+        "res": []
+      },
+      "tests": null
+    },
+    "docs": null
+  },
+  "isLoading": false,
+  "globalEnvironmentVariables": {},
+  "globalEnvSecrets": [],
+  "exportedAt": "2026-12-10T03:50:46.618Z",
+  "exportedUsing": "Bruno VS Code Extension"
+}

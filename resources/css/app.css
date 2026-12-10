@@ -1,0 +1,36 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import '@fortawesome/fontawesome-free/css/all.min.css';
+
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+.modal-content {
+    background-color: #ffffff;
+    color: #212529;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 0.5rem;
+}
+
+.modal-header,
+.modal-footer {
+    background-color: #ffffff;
+}
+
+.modal-backdrop {
+    background-color: #000000;
+}
+
+.modal-backdrop.show {
+    opacity: 0.5;
+}
+.modal-content {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.3);
+}
